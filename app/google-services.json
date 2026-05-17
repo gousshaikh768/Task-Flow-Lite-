@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "815778466426",
+    "project_id": "taskflowlite-45ea4",
+    "storage_bucket": "taskflowlite-45ea4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:815778466426:android:6fdb2818e9c27011d489c3",
+        "android_client_info": {
+          "package_name": "com.example.taskflowlite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDkGufvzZR0ZyfTLyNsuDH0d3QKezGSkk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

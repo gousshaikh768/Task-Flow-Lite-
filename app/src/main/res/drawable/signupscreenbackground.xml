@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Base gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="135"
+                android:startColor="#EEF2FF"
+                android:centerColor="#F5F0FF"
+                android:endColor="#EDE9FE" />
+        </shape>
+    </item>
+
+    <!-- Top left purple blob -->
+    <item
+        android:top="-120dp"
+        android:left="-120dp"
+        android:right="200dp"
+        android:bottom="400dp">
+        <shape android:shape="oval">
+            <solid android:color="#C4B5FD" />
+            <alpha android:alpha="0.35"/>
+        </shape>
+    </item>
+
+    <!-- Top right blue blob -->
+    <item
+        android:top="-80dp"
+        android:left="180dp"
+        android:right="-80dp"
+        android:bottom="450dp">
+        <shape android:shape="oval">
+            <solid android:color="#BFDBFE" />
+            <alpha android:alpha="0.4"/>
+        </shape>
+    </item>
+
+    <!-- Bottom left blue accent -->
+    <item
+        android:top="500dp"
+        android:left="-100dp"
+        android:right="250dp"
+        android:bottom="-100dp">
+        <shape android:shape="oval">
+            <solid android:color="#A5B4FC" />
+            <alpha android:alpha="0.3"/>
+        </shape>
+    </item>
+
+    <!-- Bottom right purple accent -->
+    <item
+        android:top="550dp"
+        android:left="200dp"
+        android:right="-80dp"
+        android:bottom="-80dp">
+        <shape android:shape="oval">
+            <solid android:color="#DDD6FE" />
+            <alpha android:alpha="0.45"/>
+        </shape>
+    </item>
+
+</layer-list>
